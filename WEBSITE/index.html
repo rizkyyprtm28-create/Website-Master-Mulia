@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="default">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PT Master Mulia Mandiri | Perusahaan Manufaktur Produk Konsumen Indonesia</title>
+    <meta
+      name="description"
+      content="PT Master Mulia Mandiri — Perusahaan manufaktur produk konsumen (FMCG) Indonesia yang menghadirkan kualitas mulia, jaminan halal, dan keberlanjutan."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
+    <a href="#main-content" class="sr-only">Langsung ke konten utama</a>
+
+    <!-- HEADER (Dynamic ID/EN & Scroll-Responsive) -->
+    <header id="site-header" class="site-header"></header>
+
+    <!-- MOBILE / COMPACT NAVIGATION DRAWER -->
+    <div id="drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-drawer" class="mobile-drawer" aria-label="Navigasi utama"></aside>
+
+    <!-- MAIN DYNAMIC APPLICATION VIEW -->
+    <main id="main-content" tabindex="-1"></main>
+
+    <!-- CORPORATE FOOTER -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <!-- STICKY BACK-TO-TOP BUTTON -->
+    <button id="back-to-top" class="back-to-top-btn" type="button" aria-label="Kembali ke atas">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5" />
+        <path d="m5 12 7-7 7 7" />
+      </svg>
+      <span id="back-to-top-label">Kembali ke atas</span>
+    </button>
+
+    <!-- INTERACTIVE MODAL (Articles, Brand Details, Job Application) -->
+    <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-panel" id="modal-panel"></div>
+    </div>
+
+    <!-- TOAST FEEDBACK BANNER -->
+    <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+    <script src="js/content.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
